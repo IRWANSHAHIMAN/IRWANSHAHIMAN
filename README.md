@@ -1,10 +1,6 @@
-#  Information Technology | Developer | UI/UX Design
+#  Information Technology | Developer
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100000000&height=200&section=header&text=WANNZ.%2RRAWR&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width=100%/>
-</p>
-
-<p align="center">
+<p>
   <b>Building ideas into simple digital experiences.</b>
 </p>
 
@@ -34,8 +30,6 @@ I'm an **Information Technology student** passionate about technology, programmi
 <p align="center">
   <img src="https://skillicons.dev/icons?i=npm,nodejs,mongodb,sqlite,vercel,netlify" />
 </p>
-
----
 
 <p align="center">
 
