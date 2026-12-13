@@ -1,174 +1,41 @@
-#  Information Technology | Developer
+# WANNZZ
 
-<p>
-  <b>Building ideas into simple digital experiences.</b>
-</p>
+**IT Student | Aspiring Software Developer**
 
----
+## 👨‍💻 About Me
 
-##  About Me
+I'm a Diploma in Information Technology student passionate about software development, web technologies and problem-solving.
 
-I'm an **Information Technology student** passionate about technology, programming, and digital design.I enjoy building **web and mobile applications**, designing user-friendly interfaces, and exploring new technologies.
+Currently improving my programming skills through academic and personal projects.
 
----
+## 🛠️ Languages & Tools
 
-##  Current Focus
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logoColor=white)
+![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=black)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=flat-square&logo=adobephotoshop&logoColor=black)
+![Canva](https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white)
 
-`Software Development` • `Web Development` • `Mobile Apps` • `UI/UX Design`
+## 🌱 Currently Learning
 
----
+- Full Stack Web Development
+- Mobile Application Development
+- Backend Development
+- Database Management
 
-##  Technologies | Tools | Design | Editing Tools
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,cpp,html,css,js,react,jquery,python,mysql,git,github,vscode" />
-</p>
+## 📂 Featured Projects
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=figma,photoshop,illustrator,postman,docker,linux,windows,firebase,androidstudio" />
-</p>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=npm,nodejs,mongodb,sqlite,vercel,netlify" />
-</p>
-
-<p align="center">
-
-<!-- UI / UX -->
-<img src="https://skillicons.dev/icons?i=figma" height="48"/>
-<img src="https://skillicons.dev/icons?i=xd" height="48"/>
-
-<!-- Adobe -->
-<img src="https://skillicons.dev/icons?i=photoshop" height="48"/>
-<img src="https://skillicons.dev/icons?i=illustrator" height="48"/>
-<img src="https://skillicons.dev/icons?i=aftereffects" height="48"/>
-<img src="https://skillicons.dev/icons?i=premiere" height="48"/>
-
-<!-- 3D -->
-<img src="https://skillicons.dev/icons?i=blender" height="48"/>
-
-</p>
-
-<br>
-
-<p align="center">
-
-<!-- Canva -->
-<img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white"/>
-
-<!-- Lightroom -->
-<img src="https://img.shields.io/badge/Lightroom-31A8FF?style=for-the-badge&logo=adobelightroom&logoColor=white"/>
-
-<!-- InDesign -->
-<img src="https://img.shields.io/badge/InDesign-FF3366?style=for-the-badge&logo=adobeindesign&logoColor=white"/>
-
-<!-- Adobe Acrobat -->
-<img src="https://img.shields.io/badge/Acrobat-EC1C24?style=for-the-badge&logo=adobeacrobatreader&logoColor=white"/>
-
-<!-- CapCut -->
-<img src="https://img.shields.io/badge/CapCut-000000?style=for-the-badge&logo=capcut&logoColor=white"/>
-
-</p>
-
-<p align="center">
-
-<!-- DaVinci Resolve -->
-<img src="https://img.shields.io/badge/DaVinci_Resolve-233A51?style=for-the-badge"/>
-
-<!-- Final Cut Pro -->
-<img src="https://img.shields.io/badge/Final_Cut_Pro-000000?style=for-the-badge&logo=apple&logoColor=white"/>
-
-<!-- OBS Studio -->
-<img src="https://img.shields.io/badge/OBS_Studio-302E31?style=for-the-badge&logo=obsstudio&logoColor=white"/>
-
-<!-- GIMP -->
-<img src="https://img.shields.io/badge/GIMP-5C5543?style=for-the-badge&logo=gimp&logoColor=white"/>
-
-<!-- Inkscape -->
-<img src="https://img.shields.io/badge/Inkscape-000000?style=for-the-badge&logo=inkscape&logoColor=white"/>
-
-</p>
-
-<p align="center">
-
-<!-- Krita -->
-<img src="https://img.shields.io/badge/Krita-3BABFF?style=for-the-badge&logo=krita&logoColor=white"/>
-
-<!-- Sketch -->
-<img src="https://img.shields.io/badge/Sketch-F7B500?style=for-the-badge&logo=sketch&logoColor=black"/>
-
-<!-- Framer -->
-<img src="https://img.shields.io/badge/Framer-0055FF?style=for-the-badge&logo=framer&logoColor=white"/>
-
-<!-- Webflow -->
-<img src="https://img.shields.io/badge/Webflow-146EF5?style=for-the-badge&logo=webflow&logoColor=white"/>
-
-<!-- Affinity Designer -->
-<img src="https://img.shields.io/badge/Affinity_Designer-134881?style=for-the-badge&logo=affinitydesigner&logoColor=white"/>
-
-</p>
-
-<p align="center">
-
-<!-- Affinity Photo -->
-<img src="https://img.shields.io/badge/Affinity_Photo-4E3188?style=for-the-badge&logo=affinityphoto&logoColor=white"/>
-
-<!-- Cinema 4D -->
-<img src="https://img.shields.io/badge/Cinema_4D-011A6A?style=for-the-badge"/>
-
-<!-- Unity -->
-<img src="https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white"/>
-
-<!-- Unreal Engine -->
-<img src="https://img.shields.io/badge/Unreal_Engine-0E1128?style=for-the-badge&logo=unrealengine&logoColor=white"/>
-
-<!-- Procreate -->
-<img src="https://img.shields.io/badge/Procreate-000000?style=for-the-badge"/>
-
-</p>
+- **Community Food Sharing Tracker** — Java OOP Project
+- **PHP Programming Notes** — Learning Resources
+- **Web Development Projects** — Academic & Personal Projects
 
 ---
 
-##  What I Like Building
-
-```text
-📱 Mobile Apps       → Simple & useful experiences
-🌐 Websites          → Modern & responsive interfaces
-🎨 UI/UX             → Clean & user-friendly designs
-💻 Programming       → Solving problems with code
-```
-
----
-
-## 📈 My Learning Journey
-
-```text
-2024 ──────── 2025 ──────── 2026 ──────── 🚀
-   │             │             │
-   └─ Programming └─ UI/UX      └─ Building Projects
-```
-
-> **Learn → Build → Improve → Repeat**
-
----
-
-## 📫 Let's Connect
-
-<p align="center">
-
-<a href="https://github.com/IRWANSHAHIMAN">
-<img src="https://img.shields.io/badge/GitHub-IRWANSHAHIMAN-181717?style=for-the-badge&logo=github">
-</a>
-
-</p>
-
----
-
-<p align="center">
-  <i>"Every project is an opportunity to learn something new."</i>
-</p>
-
-<p align="center">
-  ⭐ Thanks for visiting my profile!
-</p>
-
-
+*Learn continuously. Build consistently. Improve every day.*
